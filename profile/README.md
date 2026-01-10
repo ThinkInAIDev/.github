@@ -1,6 +1,8 @@
 # ThinkInAI - 与 AI 共创未来
 
-**官网：[https://thinkinai.xyz](https://thinkinai.xyz)**
+**ThinkInAI 官网：[https://thinkinai.xyz](https://thinkinai.xyz)**
+
+**ThinkInAI 星科社区知识库: [https://xcnbiz6fmo2a.feishu.cn/wiki/MM8Qw7yLWiZW5ykqUSkcPZbmnib](https://xcnbiz6fmo2a.feishu.cn/wiki/MM8Qw7yLWiZW5ykqUSkcPZbmnib)**
 
 ![ThinkInAI Logo](https://thinkinai.xyz/images/logo.png)
 
@@ -32,4 +34,4 @@ ThinkInAI 致力于打造一个专业、开放、充满活力的 AI 生态系统
 
 ![ThinkInAI 公众号](https://thinkinai.xyz/images/ThinkInAI.png)
 
-© 2025 ThinkInAI. All rights reserved.
+© 2026 ThinkInAI. All rights reserved.
